@@ -1,4 +1,4 @@
-# Testing for Stable Intervals in Non-Stationary Time Series
+# A Functional Central Limit Theorem for Locally Stationary Time Series in Banach Spaces
 
 This repository contains the code for the methods and experiments presented in the paper titled:
 
@@ -28,8 +28,16 @@ The temperature curves used for the experiments are in the subfolder `data` of t
 
 If you use this code in your own work, please cite the following pre-print (or the peer reviewed paper, once available):
 
- - tba
-    
+Heinrichs, F., & Rodríguez, L. A. (2026). A Functional Central Limit Theorem for Locally Stationary Time Series in Banach Spaces. *arXiv preprint arXiv:2609.25791*.
+
+BibTeX:
+
+        @article{heinrichs2026functional,
+          title={A Functional Central Limit Theorem for Locally Stationary Time Series in Banach Spaces},
+          author={Heinrichs, Florian and Rodr{\'\i}guez, Luis-Alberto},
+          journal={arXiv preprint arXiv:2609.25791},
+          year={2026}
+        }
 
 ### License
 
